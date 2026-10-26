@@ -5,10 +5,11 @@ font-feature = +liga
 
 # Theme
 theme = light:Rose Pine Dawn,dark:Rose Pine
+palette-generate = true
 
 # Background
 background-opacity = 0.8
-background-blur = 30
+background-blur = macos-glass-regular
 
 # Window
 window-padding-x = 3
@@ -25,6 +26,7 @@ mouse-hide-while-typing = true
 copy-on-select = true
 notify-on-command-finish = unfocused
 scrollbar = never
+split-preserve-zoom = navigation
 
 # SSH
 shell-integration-features = ssh-env,ssh-terminfo
