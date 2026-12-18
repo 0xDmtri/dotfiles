@@ -4,7 +4,7 @@ font-size = 11
 font-feature = +liga
 
 # Theme
-theme = light:Rose Pine Dawn,dark:Rose Pine
+theme = light:~/repos/elegy/ghostty/Elegy Day,dark:~/repos/elegy/ghostty/Elegy
 palette-generate = true
 
 # Background

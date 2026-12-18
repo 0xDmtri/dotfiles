@@ -2,22 +2,15 @@
 
 return {
     {
-        "rose-pine/neovim",
-        name = "rose-pine",
+        dir = vim.fn.expand("~/repos/elegy"),
+        name = "elegy",
+        lazy = false,
         priority = 1000,
-        config = function()
-            require("rose-pine").setup({
-                variant = "auto",
-                dark_variant = "main",
-                enable = {
-                    terminal = true,
-                    legacy_highlights = true,
-                },
-                styles = {
-                    transparency = vim.g.transparent_enabled,
-                },
-            })
-            vim.cmd.colorscheme("rose-pine")
+        opts = {},
+        config = function(plugin, opts)
+            vim.opt.runtimepath:prepend(plugin.dir .. "/nvim")
+            require("elegy").setup(opts)
+            vim.cmd.colorscheme("elegy")
         end,
     },
 
