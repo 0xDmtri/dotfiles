@@ -46,6 +46,7 @@ return {
                 "go",
                 "lua",
                 "python",
+                "ron",
                 "rust",
                 "zig",
                 "tsx",
