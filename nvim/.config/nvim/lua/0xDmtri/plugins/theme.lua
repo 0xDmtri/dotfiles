@@ -2,7 +2,7 @@
 
 return {
     {
-        dir = vim.fn.expand("~/repos/elegy"),
+        "0xDmtri/Elegy",
         name = "elegy",
         lazy = false,
         priority = 1000,
