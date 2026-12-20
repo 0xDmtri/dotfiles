@@ -22,7 +22,7 @@ source <(fzf --zsh)
 eval "$(zoxide init zsh)"
 
 # Bun completions (interactive-only)
-[ -s "/Users/dmtri/.bun/_bun" ] && source "/Users/dmtri/.bun/_bun"
+[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
 
 # Aliases
 alias ssh-agent="/opt/homebrew/bin/ssh-agent"
@@ -169,4 +169,4 @@ _dwf_wrap_vigor_aliases() {
 _dwf_wrap_vigor_aliases
 _dwf_ensure_ssh_agent quiet || true
 
-export PATH="/Users/dmtri/.nanocode/bin:$PATH"
+export PATH="$HOME/.nanocode/bin:$PATH"
